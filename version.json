@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/2985080328496696/ct6j3w4a46akucb417x7o1md/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/1924364515642826/7m1md3pz4i53x76i0v584163/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -9,7 +9,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part05",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06"
  ],
- "notes": "Cinema Black 1.9: إصلاح الشاشة السوداء والانهيار، عرض أفقي بأيقونات بيضاء نظيفة، إيقاف/تشغيل سكري شفاف وسط فقط، ضغطتين يمين +10 ويسار -10، ترجمة وصوت وسرعة وتحجيم. Android 8+ وarm64.",
- "versionCode": 10,
- "versionName": "1.9"
+ "notes": "Cinema Black 2.0: إصلاح سبب انهيار التشغيل (كلاس CircularIntArray كان مفقودًا من الحزمة)، فك فيديو متزامن أثبت، تسجيل سبب أي توقف وعرضه عند الفتح التالي، تخفيف حمل التورنت. Android 8+ وarm64.",
+ "versionCode": 11,
+ "versionName": "2.0"
 }
