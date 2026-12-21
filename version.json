@@ -1,6 +1,6 @@
 {
  "apkUrl": "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64",
- "notes": "Cinema Black 1.4: التطبيق فاضي من الصفر دون عينات، والإدارة ترفع ملفات تورنت الأفلام بنفسها.",
- "versionCode": 5,
- "versionName": "1.4"
+ "notes": "Cinema Black 1.5: رفع الإدارة للتورنت/الأعمال يُنشر للكل عبر Supabase ويظهر عند كل المشتركين دون تحديث (بعد تشغيل SQL مرة واحدة).",
+ "versionCode": 6,
+ "versionName": "1.5"
 }
