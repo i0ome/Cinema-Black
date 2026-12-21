@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/2370853447104576/4wvksnx7chqy1w76myebmgaw/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/2404690550281396/p4pkrhj3rb0aberveium7os1/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -9,7 +9,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part05",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06"
  ],
- "notes": "Cinema Black 2.1: ترجمة عربية AI من مسار الترجمة المدمج أثناء التشغيل مع كاش، وكل الترجمات أسفل الشاشة لا في النص. الإدارة تعدّل وتحذف الأفلام والمسلسلات والحلقات وينعكس عند الكل (الحذف يحتاج SQL الحذف مرة واحدة). صفحة العمل: غلاف كبير فوق، وتحت الاسم والوصف. Android 8+ وarm64.",
- "versionCode": 12,
- "versionName": "2.1"
+ "notes": "Cinema Black 2.2: إذا رفعت الإدارة ملف تورنت مسلسل فيه عدة حلقات، تنقسم الحلقات من نفسها مرتبة بالموسم والحلقة (S01E01 وأنماط مشابهة) وكل حلقة تشغّل ملفها من نفس التورنت، وينشر للكل دون SQL جديد. Magnet اليدوي يجلب بياناته من البذور للتقسيم، وإن ما وصلت ينضاف كعمل واحد. Android 8+ وarm64.",
+ "versionCode": 13,
+ "versionName": "2.2"
 }
