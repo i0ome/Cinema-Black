@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/30642333795367509/i5pguggzxkhp572ttonmjfye/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/2442412339899157/lvvsd3uyyeu24aq2ilswe1rh/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -7,7 +7,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part03",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part04"
  ],
- "notes": "Cinema Black 1.6: بث التورنت داخل التطبيق (libtorrent، تنزيل متسلسل، حالة أقران/بذور)، وغلاف من الجهاز أو رابط ينشر مع العمل. Android 8+ وarm64.",
- "versionCode": 7,
- "versionName": "1.6"
+ "notes": "Cinema Black 1.7: شاشة عرض نظيفة فقط، تكبير شاشة كاملة أفقي، وبدء بث أسرع. Android 8+ وarm64.",
+ "versionCode": 8,
+ "versionName": "1.7"
 }
