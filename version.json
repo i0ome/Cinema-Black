@@ -1,6 +1,6 @@
 {
  "apkUrl": "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64",
- "notes": "Cinema Black 1.2: بعد رفع .torrent أو Magnet اختر قسمًا/تصنيفًا موجودًا أو أنشئ قسمًا جديدًا يظهر في الرئيسية والتصنيفات ويبقى محفوظًا.",
- "versionCode": 3,
- "versionName": "1.2"
+ "notes": "Cinema Black 1.3: تسجيل دخول/إنشاء حساب قبل كل شي، ودخول الإدارة Lymon من نفس الشاشة، وجلسة محفوظة وتسجيل خروج من حسابي.",
+ "versionCode": 4,
+ "versionName": "1.3"
 }
