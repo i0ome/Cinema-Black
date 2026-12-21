@@ -1,6 +1,6 @@
 {
  "apkUrl": "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64",
- "notes": "Cinema Black 1.0: أول إصدار — رئيسية وبحث وأفلام ومسلسلات من الكتالوج اليومي ومشغّل واشتراكات وحساب إداري.",
- "versionCode": 1,
- "versionName": "1.0"
+ "notes": "Cinema Black 1.1: حساب إدارة مخفي، ورفع ملف .torrent أو رابط Magnet من داخل التطبيق وإضافته للكتالوج (للمحتوى القانوني فقط).",
+ "versionCode": 2,
+ "versionName": "1.1"
 }
