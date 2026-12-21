@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/1186759617103329/7ca2ztj1chx6kyp5mcirxx1i/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/1147556224577654/w41dxo47ah5cxntnp30zyf77/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -9,7 +9,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part05",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06"
  ],
- "notes": "Cinema Black 2.7: قسم قنوات مباشرة جديد فيه كل قنوات iptv-org (أكثر من 11 ألف قناة) بصور شعاراتها، كل قناة في تصنيفها بأسماء عربية (رياضة/أخبار/أطفال/أفلام/موسيقى/وثائقي/عامة...) وفلاتر عربية/السعودية/اليمن والمفضلة، بحث فوري والكيبورد ثابت، وتشغيل مباشر داخل التطبيق. بعض القنوات قد تكون محجوبة أو تتوقف لأنها بث عام. Android 8+ وarm64.",
- "versionCode": 18,
- "versionName": "2.7"
+ "notes": "Cinema Black 2.8: إصلاح توقف الفيلم/المسلسل فجأة أثناء المتابعة: مؤشر تحميل واضح عند انتظار البذور بدل أيقونة تشغيل مضللة، استئناف تلقائي من نفس الموضع دون رجوع الوقت للصفر، بدء أسرع وأولوية مستمرة للقطع القادمة وbuffer أكبر بعد البدء حتى يقل التقطيع، ونص تحميل كامل مع حالة البذور والسرعة. التوقف ما زال ممكنًا إن البذور ضعيفة أو انقطعت. Android 8+ وarm64.",
+ "versionCode": 19,
+ "versionName": "2.8"
 }
