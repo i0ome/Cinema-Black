@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/1500083905648785/p5rt6935ucar8txqsmzqef6l/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/1167866562526839/ay3fo6qaojas88ue003qjty4/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -9,7 +9,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part05",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06"
  ],
- "notes": "Cinema Black 2.4: إدارة الأعمال والحلقات قائمة مطوية تضغطها تطلع كل الأفلام والمسلسلات والمسرحيات، وفيها بحث فوري بالاسم عشان تعدّل أي عمل، مع عدد النتائج وتعديل وحذف لكل نتيجة. Android 8+ وarm64.",
- "versionCode": 15,
- "versionName": "2.4"
+ "notes": "Cinema Black 2.5: إصلاح البحث (الكيبورد ما يختفي أثناء الكتابة في الرئيسية والإدارة) وقائمة رئيسية تلف يمينًا بالسحب تختار الإدارة أعمالها ونصها بدل فيلم اليوم وتنعكس للكل دون تحديث. Android 8+ وarm64.",
+ "versionCode": 16,
+ "versionName": "2.5"
 }
