@@ -1,6 +1,13 @@
 {
- "apkUrl": "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64",
- "notes": "Cinema Black 1.5: رفع الإدارة للتورنت/الأعمال يُنشر للكل عبر Supabase ويظهر عند كل المشتركين دون تحديث (بعد تشغيل SQL مرة واحدة).",
- "versionCode": 6,
- "versionName": "1.5"
+ "apkUrl": "https://muse.ai/files/654021421134506/30642333795367509/i5pguggzxkhp572ttonmjfye/CinemaBlack.apk",
+ "apkParts": [
+  "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
+  "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
+  "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part02",
+  "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part03",
+  "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part04"
+ ],
+ "notes": "Cinema Black 1.6: بث التورنت داخل التطبيق (libtorrent، تنزيل متسلسل، حالة أقران/بذور)، وغلاف من الجهاز أو رابط ينشر مع العمل. Android 8+ وarm64.",
+ "versionCode": 7,
+ "versionName": "1.6"
 }
