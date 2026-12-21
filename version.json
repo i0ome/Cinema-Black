@@ -1,6 +1,6 @@
 {
  "apkUrl": "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64",
- "notes": "Cinema Black 1.1: حساب إدارة مخفي، ورفع ملف .torrent أو رابط Magnet من داخل التطبيق وإضافته للكتالوج (للمحتوى القانوني فقط).",
- "versionCode": 2,
- "versionName": "1.1"
+ "notes": "Cinema Black 1.2: بعد رفع .torrent أو Magnet اختر قسمًا/تصنيفًا موجودًا أو أنشئ قسمًا جديدًا يظهر في الرئيسية والتصنيفات ويبقى محفوظًا.",
+ "versionCode": 3,
+ "versionName": "1.2"
 }
