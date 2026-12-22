@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/1169367008802278/5g4z540xsmg76eno2bzbtzvt/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/916293841562431/0kjxpncfbfsgzkbp5fayyu7x/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -7,9 +7,10 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part03",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part04",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part05",
-  "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06"
+  "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06",
+  "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part07"
  ],
- "notes": "Cinema Black 4.0: أشكال احترافية للتطبيق كله أسود/ذهبي وكل المزايا تبقى. ملفات مثل Netflix: 3 ملفات لكل مشترك بقائمة ومكان مشاهدة وصورة خاصة. صفحة العمل: الفيلم/الحلقة تشتغل فوق في نفس الصفحة وتتصفح تحتها المواسم ومربعات الحلقات وأفلام مماثلة، وأيقونات يجمع/تحميل/تعليق/يشارك وزر الصوت الأصلي، وثلاث نقاط في شاشة العرض فيها الترجمة والجودة والسرعة. إعدادات الإدارة صفحة مستقلة من حسابي، ورفع مكتبة صار اسمه رفع ويقسم مكتبة المسلسل حلقات. Android 8+ وarm64.",
- "versionCode": 24,
- "versionName": "4.0"
+ "notes": "Cinema Black 4.1: هوية ليلية جديدة كاملة أسود/بنفسجي-أزرق بلوجو C ومثلث تشغيل في كل الصفحات، وإنترو متحرك بصوت عند فتح التطبيق قابل للتخطي باللمس. ملفات الحساب بشكل جديد تطلع من تحت بعد الإنترو للمشترك فقط وتختار ملفك، وتبديلها من حسابي. إلغاء التعليقات نهائيًا، وإصلاح تكرار التشغيل المدمج. Android 8+ وarm64.",
+ "versionCode": 25,
+ "versionName": "4.1"
 }
