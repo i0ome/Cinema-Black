@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/1906040650749686/qbwc5xvblcb0jfjb0zlbcd6v/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/1722587592756074/7g1488gp5bts7ue6w8vkypqd/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -9,7 +9,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part05",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06"
  ],
- "notes": "Cinema Black 3.0: إصلاح جذري للتقديم +10 والتأخير -10 وشريط الوقت حتى لا يرجع الفيلم للبداية: هدف القفز يبقى محميًا وظاهرًا أثناء التحميل مهما طال، وإعادة المحاولة متدرجة للهدف نفسه وإعادة بناء المشغّل بعد خطأ ترجع للهدف لا صفر، وأولوية قطع التورنت حول موضع القفز مع مسح أولويات المواضع القديمة وطلبات التحميل القديمة. Android 8+ وarm64.",
- "versionCode": 21,
- "versionName": "3.0"
+ "notes": "Cinema Black 3.1: إصلاح تقديم الفيلم من جذره: خادم البث لا يرسل بايتات صفرية من قطع تورنت غير محمّلة عند حدود القطع (كانت تفسد فهرس MKV فيرجع أي تقديم للبداية)، ومنطقة ذيل الملف وفهرس Cues تكتمل قبل بدء التشغيل، واتصالات Range المتزامنة لا تُقطع، وأثناء التقديم مؤشر تحميل صادق وإيقاف مؤقت حتى يهبط المحتوى عند الموضع فعليًا مع إعادة محاولة دورية وإعادة بناء المستخرج إن لم يكن الملف قابلًا للقفز. Android 8+ وarm64.",
+ "versionCode": 22,
+ "versionName": "3.1"
 }
