@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/1946823899820065/dfwrw8uzj6qhkhic7rmv7yex/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/1906040650749686/qbwc5xvblcb0jfjb0zlbcd6v/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -9,7 +9,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part05",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06"
  ],
- "notes": "Cinema Black 2.9: إخفاء إحصائيات التورنت أثناء التحميل (نص نظيف فقط)، إلغاء نظام الاشتراك القديم وتبويب اشتراكي والدفع، واستبداله برموز اشتراك تنشئها الإدارة بمدة وعدد أشخاص: الحساب غير المفعّل يقف على شاشة بيضاء فيها خانة رمز الاشتراك (يحتاج تشغيل SQL رموز الاشتراك في Supabase مرة واحدة). إصلاح التقديم +10 حتى لا يرجع للبداية، وحفظ مكان المشاهدة مع خيار متابعة من مكان ما وقفت أو من البداية. Android 8+ وarm64.",
- "versionCode": 20,
- "versionName": "2.9"
+ "notes": "Cinema Black 3.0: إصلاح جذري للتقديم +10 والتأخير -10 وشريط الوقت حتى لا يرجع الفيلم للبداية: هدف القفز يبقى محميًا وظاهرًا أثناء التحميل مهما طال، وإعادة المحاولة متدرجة للهدف نفسه وإعادة بناء المشغّل بعد خطأ ترجع للهدف لا صفر، وأولوية قطع التورنت حول موضع القفز مع مسح أولويات المواضع القديمة وطلبات التحميل القديمة. Android 8+ وarm64.",
+ "versionCode": 21,
+ "versionName": "3.0"
 }
