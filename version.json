@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/2483248185816454/bj9m9qganhffo0mk4uwu4gew/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/1045573981216457/htby0h39uthues2fihqjijm6/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -10,7 +10,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part07"
  ],
- "notes": "Cinema Black 4.4: شاهد الآن مرتفعة وحفظ في قائمتي تحتها، آخر ما أضيف بالأحدث، زر إدارة يفتح صفحة كاملة (رموز اشتراك بالاسم يومي/شهري/سنوي أو مباشر مع مدة وعدد أشخاص ونسخ وحذف وتعطيل ومتبقي، إدارة حلقات وأفلام ببحث وإعدادات قنوات تعديل اسم وصورة للكل، إضافة فيها إعدادات لوحة الرئيسية وإضافة عمل ورفع تورنت ورفع مكتبة تورنت)، إعدادات ⚙️ في حسابي (تسمية ملف، باسورد، أفتار حساب، أفتار ملف، اشتراك، تحديث، خروج)، سهم رمادي شفاف بدل الدائرة، سحب تفاعلي بين الصفحات والرجوع يتبع الإصبع. Android 8+ وarm64.",
- "versionCode": 28,
- "versionName": "4.4"
+ "notes": "Cinema Black 4.5: رفع مكتبة تورنت ورفع تورنت يفهمان وحدهما إذا العمل مسلسل أو فيلم من ملفات الحلقات (SxxExx أو أرقام حلقات أو أسماء متشابهة) فينشأ مسلسل واحد بحلقاته مرتبة لا أفلام منفصلة، ومكتبة الأعمال المختلفة تبقى مستقلة وكل مسلسل يجمع حلقاته. المعاينة قبل النشر تبين ما فهمه التطبيق وعدد الحلقات. إعادة رفع نفس التورنت لا تنشئ نسخة مكررة بل تحدّث الموجود أو تُتجاوز. زر تنظيف المكررات في إدارة الأعمال يحذف الأفلام المنفصلة التي هي حلقات مسلسل موجود بموافقة الإدارة. Android 8+ وarm64.",
+ "versionCode": 29,
+ "versionName": "4.5"
 }
