@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/1487140272946508/z104optdofx40mv0xwcjox5e/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/1481086063558418/zywbrgb247deqivhlogszc3v/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -10,7 +10,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part07"
  ],
- "notes": "Cinema Black 4.7: تقسيم مكتبة مؤكد بلا تخمين (مسلسل بحلقاته، فيلم فيلمًا، والغامض يسأل قبل النشر)، إلغاء وسم العالق من العرض نهائيًا مع زر نشر كل العالق محليًا بتقدم ونتيجة لكل عمل وتأكيد كتالوج، ضغط أغلفة ونشر مرحلي وإعادة محاولة ذكية، وحسابات وملفات وأفتارات أونلاين بعد تشغيل SQL الحسابات (قبلها تشتغل محليًا وترحّل عند الدخول). Android 8+ وarm64.",
- "versionCode": 31,
- "versionName": "4.7"
+ "notes": "Cinema Black 4.8: إصلاح برمجة رفع مكتبة تورنت كاملة — قراءة تورنت آمنة وhash صحيح، تقسيم مسلسل/فيلم مؤكد (ثلاثية السنوات أفلام مستقلة)، نشر بتأكيد كتالوج وإدراج فوري للمنشور في كل الصفحات والبحث وآخر ما أضيف، جلب كتالوج مقسّم بأعمدة لازمة بلا بديل فارغ يمحو العرض، إلغاء حجب علامات الحذف القديمة وإعادة نشر نفس المعرف، بحث بلا حساسية حالة وبالعربي والإنجليزي ويتجاوز تصنيفًا سابقًا، وتصفير بحث/تصنيف عند تبديل الصفحات. Android 8+ وarm64.",
+ "versionCode": 32,
+ "versionName": "4.8"
 }
