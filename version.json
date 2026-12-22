@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/1045573981216457/htby0h39uthues2fihqjijm6/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/1165177553083161/4opg782w0g412g151ydaf3je/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -10,7 +10,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part07"
  ],
- "notes": "Cinema Black 4.5: رفع مكتبة تورنت ورفع تورنت يفهمان وحدهما إذا العمل مسلسل أو فيلم من ملفات الحلقات (SxxExx أو أرقام حلقات أو أسماء متشابهة) فينشأ مسلسل واحد بحلقاته مرتبة لا أفلام منفصلة، ومكتبة الأعمال المختلفة تبقى مستقلة وكل مسلسل يجمع حلقاته. المعاينة قبل النشر تبين ما فهمه التطبيق وعدد الحلقات. إعادة رفع نفس التورنت لا تنشئ نسخة مكررة بل تحدّث الموجود أو تُتجاوز. زر تنظيف المكررات في إدارة الأعمال يحذف الأفلام المنفصلة التي هي حلقات مسلسل موجود بموافقة الإدارة. Android 8+ وarm64.",
- "versionCode": 29,
- "versionName": "4.5"
+ "notes": "Cinema Black 4.6: إصلاح النشر الكاذب للكتالوج. لا رسالة نجاح نشر أو حذف أو لوحة أو قنوات إلا بعد رد الباك إند وإعادة قراءة الكتالوج والتأكد من ظهور العمل ببياناته أو غيابه عند الحذف. عند الفشل سبب واضح بالعربية (تجزئة إدارة أو شبكة أو صلاحيات أو حجم أو حقل ناقص) مع زر إعادة محاولة، والعمل يبقى موسومًا لم يُنشر بعد مع زر نشر في إدارة الأعمال حتى ينجح فعلًا. Android 8+ وarm64.",
+ "versionCode": 30,
+ "versionName": "4.6"
 }
