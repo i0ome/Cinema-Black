@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/916293841562431/0kjxpncfbfsgzkbp5fayyu7x/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/2349255322593656/5r22dl6v2v1r5zhlrimwz4yg/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -10,7 +10,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part07"
  ],
- "notes": "Cinema Black 4.1: هوية ليلية جديدة كاملة أسود/بنفسجي-أزرق بلوجو C ومثلث تشغيل في كل الصفحات، وإنترو متحرك بصوت عند فتح التطبيق قابل للتخطي باللمس. ملفات الحساب بشكل جديد تطلع من تحت بعد الإنترو للمشترك فقط وتختار ملفك، وتبديلها من حسابي. إلغاء التعليقات نهائيًا، وإصلاح تكرار التشغيل المدمج. Android 8+ وarm64.",
- "versionCode": 25,
- "versionName": "4.1"
+ "notes": "Cinema Black 4.2: إصلاح عاجل لصفحات 4.1 الفارغة — الخلفية الليلية صارت رسمًا على الجذر لا طبقة تحجب المحتوى، وإزالة ظلال العناصر داخل التمرير، وتصفير موضع التمرير عند كل صفحة، وإزالة الإنترو ولوحة الملفات حتميًا دون اعتماد على الأنيميشن. الهوية الليلية والإنترو والملفات من تحت كما هي. Android 8+ وarm64.",
+ "versionCode": 26,
+ "versionName": "4.2"
 }
