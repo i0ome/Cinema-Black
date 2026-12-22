@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/1104395366048540/zhwdx2vjwsuwtw9g0vkxkokc/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/1169367008802278/5g4z540xsmg76eno2bzbtzvt/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -9,7 +9,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part05",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06"
  ],
- "notes": "Cinema Black 3.2: إصلاح تقديم المسلسلات ذات البذور الضعيفة (مثل الشتاء الأسود والنصاب): لا استسلام برسالة تعذّر ما دامت البذور ترد، انتظار أطول بمؤشر صادق وإعادة محاولة متدرجة هادئة وقفز تقريبي عند الحاجة، وأولوية قطع جماعية سريعة لموضع التقديم. صفحة العمل: سهم رجوع شفاف سكري وسحب من اليمين لليسار للرجوع. لوحة الرئيسية: زر حفظ في قائمتي تحت شاهد الآن. Android 8+ وarm64.",
- "versionCode": 23,
- "versionName": "3.2"
+ "notes": "Cinema Black 4.0: أشكال احترافية للتطبيق كله أسود/ذهبي وكل المزايا تبقى. ملفات مثل Netflix: 3 ملفات لكل مشترك بقائمة ومكان مشاهدة وصورة خاصة. صفحة العمل: الفيلم/الحلقة تشتغل فوق في نفس الصفحة وتتصفح تحتها المواسم ومربعات الحلقات وأفلام مماثلة، وأيقونات يجمع/تحميل/تعليق/يشارك وزر الصوت الأصلي، وثلاث نقاط في شاشة العرض فيها الترجمة والجودة والسرعة. إعدادات الإدارة صفحة مستقلة من حسابي، ورفع مكتبة صار اسمه رفع ويقسم مكتبة المسلسل حلقات. Android 8+ وarm64.",
+ "versionCode": 24,
+ "versionName": "4.0"
 }
