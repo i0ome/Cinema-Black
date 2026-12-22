@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/1481086063558418/zywbrgb247deqivhlogszc3v/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/1201044062393246/sdzqn2qvu92rle5x0n19jjyd/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -10,7 +10,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part07"
  ],
- "notes": "Cinema Black 4.8: إصلاح برمجة رفع مكتبة تورنت كاملة — قراءة تورنت آمنة وhash صحيح، تقسيم مسلسل/فيلم مؤكد (ثلاثية السنوات أفلام مستقلة)، نشر بتأكيد كتالوج وإدراج فوري للمنشور في كل الصفحات والبحث وآخر ما أضيف، جلب كتالوج مقسّم بأعمدة لازمة بلا بديل فارغ يمحو العرض، إلغاء حجب علامات الحذف القديمة وإعادة نشر نفس المعرف، بحث بلا حساسية حالة وبالعربي والإنجليزي ويتجاوز تصنيفًا سابقًا، وتصفير بحث/تصنيف عند تبديل الصفحات. Android 8+ وarm64.",
- "versionCode": 32,
- "versionName": "4.8"
+ "notes": "Cinema Black 4.9: إصلاح عاجل للكتالوج — أعمالك ما انحذفت؛ 4.8 كانت تطلب عمود trailer غير الموجود في الجدول فيرجع الجلب 400 وتختفي الأعمال من العرض. الحين جلب خفيف بلا أغلفة أولًا ثم الأغلفة في الخلفية، سلسلة بدائل أعمدة لا يقتلها عمود ناقص، إعادة محاولة، كاش آخر نسخة حقيقي لا تمحوه نسخة فارغة أبدًا، ورسالة هادئة عند فشل التحديث مع بقاء الأعمال ظاهرة. Android 8+ وarm64.",
+ "versionCode": 33,
+ "versionName": "4.9"
 }
