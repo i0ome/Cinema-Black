@@ -1,5 +1,5 @@
 {
- "apkUrl": "https://muse.ai/files/654021421134506/1676556237210329/4gqhbeal1snsw66xljynihfs/CinemaBlack.apk",
+ "apkUrl": "https://muse.ai/files/654021421134506/2483248185816454/bj9m9qganhffo0mk4uwu4gew/CinemaBlack.apk",
  "apkParts": [
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part00",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part01",
@@ -10,7 +10,7 @@
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part06",
   "https://raw.githubusercontent.com/i0ome/Cinema-Black/main/CinemaBlack.apk.b64.part07"
  ],
- "notes": "Cinema Black 4.3: الشكل الجديد المعتمد — شبكة أغلفة كبيرة 3 في الصف من الحافة للحافة في الأفلام والمسلسلات بشارات والاسم والسنة فوق تدرج أسفل الغلاف وفلاتر وحركة صعود متدرجة، قنوات شبكة شعارات كبيرة بمباشر ومفضلة، رئيسية بلوحة عريضة تلف يمينًا وتابع المشاهدة والأكثر مشاهدة وشبكة ظاهرة، إلغاء المساحة الفارغة فوق، حسابي إعدادات موحدة وقسم إدارة داخلي، الإنترو وطلوع الملفات من تحت كما المعاينة. Android 8+ وarm64.",
- "versionCode": 27,
- "versionName": "4.3"
+ "notes": "Cinema Black 4.4: شاهد الآن مرتفعة وحفظ في قائمتي تحتها، آخر ما أضيف بالأحدث، زر إدارة يفتح صفحة كاملة (رموز اشتراك بالاسم يومي/شهري/سنوي أو مباشر مع مدة وعدد أشخاص ونسخ وحذف وتعطيل ومتبقي، إدارة حلقات وأفلام ببحث وإعدادات قنوات تعديل اسم وصورة للكل، إضافة فيها إعدادات لوحة الرئيسية وإضافة عمل ورفع تورنت ورفع مكتبة تورنت)، إعدادات ⚙️ في حسابي (تسمية ملف، باسورد، أفتار حساب، أفتار ملف، اشتراك، تحديث، خروج)، سهم رمادي شفاف بدل الدائرة، سحب تفاعلي بين الصفحات والرجوع يتبع الإصبع. Android 8+ وarm64.",
+ "versionCode": 28,
+ "versionName": "4.4"
 }
